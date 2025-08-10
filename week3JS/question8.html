@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         function primeInRange(n1, n2) {
+     for (let i = n1; i <= n2; i++) {
+       if (isPrime(i)) {
+         return true;
+       }
+     }
+     return false;
+   }
+  
+   function isPrime(num) {
+         if (num < 2) {
+     return false;
+    }
+     for (let i = 2; i <= Math.sqrt(num); i++) {
+       if (num % i === 0) {
+         return false;
+       }
+     }
+     return true;
+   }
+ console.log(primeInRange(1,100))  
+  
+ function shiftToLeft(x, y) {
+     return x * Math.pow(2, y);
+ }
+ console.log(shiftToLeft(-32,2))
+
+ function binary(decimal) {
+     let binaryStr = "";
+     let remainder;
+  
+     while (decimal > 0) {
+       remainder = decimal % 2;
+       binaryStr = remainder + binaryStr;
+       decimal = Math.floor(decimal / 2);
+     }
+  
+     return binaryStr;
+   }
+ console.log(binary(9))
+    </script>
+</body>
+</html>
